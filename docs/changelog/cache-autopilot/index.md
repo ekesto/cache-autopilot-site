@@ -7,6 +7,21 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.5.13
+
+*Release Date 23rd November 2026*
+
+* Compatibility: Cache Autopilot now requires WordPress 6.6 or newer.
+* Compatibility: Tested with WordPress 7.2 (RC2), including full Free and PRO regression testing.
+* Compatibility: Updated the WordPress libraries used by Cache Invalidator and Cache Warmup and fixed the display of error icons on both settings screens.
+* Compatibility: WP Rocket – Improved compatibility with version 3.24.2 for manual URL purges, content updates, and language-specific cache clears.
+* Fix: Editorial Notes and reactions no longer trigger unnecessary frontend cache purges.
+* Fix: Synced-pattern references containing JSON whitespace are now detected correctly.
+* Fix: Synced-pattern changes now refresh affected archive URLs, even when no individual pages are resolved.
+* Enhancement: Synced-pattern resolution now detects database query failures and applies the configured fallback instead of proceeding with incomplete results.
+* Enhancement: WordPress.org Plugin Check compatibility, resolving all reported errors and warnings.
+* [PRO] Fix: ACF relationship changes now correctly refresh affected WordPress Pages, including during background processing.
+
 ### 1.5.12
 
 *Release Date: 20th November 2026*
