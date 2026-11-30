@@ -7,6 +7,15 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.6.1
+
+*Release Date 30th November 2026*
+
+* Performance: Eliminate unnecessary database writes during routine plugin initialisation, preserving upgrade and recovery safeguards.
+* Enhancement: Optimized release workflow and repository.
+* Enhancement: Support Debug Log export UX improved, and verbose logging noise reduced.
+* Fix: Correcting a sitemap URL now clears the Warmup warning after one save.
+
 ### 1.6.0
 
 *Release Date 29th November 2026*
