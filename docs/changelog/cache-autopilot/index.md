@@ -7,6 +7,19 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.6.2
+
+*Release Date 3rd December 2026*
+
+* Enhancement: Button added to stop the current cache warmup from Recent runs.
+* Enhancement: Made settings UI wording clearer.
+* Fix: FlyingPress – After you use Purge Everything, Cache Autopilot now correctly preloads your pages in the background.
+* Fix: Cache Enabler – Background preload now starts only after the site cache has been cleared, preventing premature and duplicate invalidation signals.
+* Fix: Breeze – REST and manual cache purges now correctly trigger background preload after the affected cache entries have been cleared.
+* Fix: WordPress Multisite – Full cache warmup is now correctly scheduled for each affected site when multiple sites are purged in the same request.
+* Compatibility: Tested with WordPress 7.2 RC4.
+* [PRO] Security: Updated the PRO licensing SDK to Freemius 2.13.5, which tightens opt-in permissions and improves how account messages are displayed.
+
 ### 1.6.1
 
 *Release Date 30th November 2026*
