@@ -7,6 +7,14 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.6.3
+
+*Release Date 9th December 2026*
+
+* Fix: Prevented unintended homepage warmups when updating post types with query-based singular permalinks.
+* Enhancement: Updated screenshots.
+* [PRO] Fix: WPML – Updating translated content now correctly refreshes the corresponding language version of configured target pages.
+
 ### 1.6.2
 
 *Release Date 3rd December 2026*
