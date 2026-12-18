@@ -7,6 +7,13 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.6.4
+
+*Release Date 18th December 2026*
+
+* Enhancement: Cache Warmup admin bar actions now run without reloading the current page, preserving unsaved edits and providing inline status feedback.
+* Fix: Cache Warmup – Prevented redundant full warmup runs when multiple cache purges occur during preparation and can be covered by the same run.
+
 ### 1.6.3
 
 *Release Date 9th December 2026*
