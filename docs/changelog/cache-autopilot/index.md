@@ -7,6 +7,12 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.7.1
+
+*Release Date 19th December 2026*
+
+* Fix: Resolved an issue introduced in 1.7.0 where a cache purge during the plugin update process could trigger a PHP fatal error.
+
 ### 1.7.0
 
 *Release Date 19th December 2026*
