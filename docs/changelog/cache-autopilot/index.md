@@ -7,6 +7,16 @@ title: Cache Autopilot Changelog
 
 > Note: Free and PRO packages share the same version number. Some releases may only affect PRO features, but version alignment keeps package compatibility, support, and upgrade paths consistent.
 
+### 1.7.0
+
+*Release Date 19th December 2026*
+
+* New: Additional Warmup URLs — Include pages outside your XML sitemaps in full cache warmups.
+* New: Developer filter [`ekesto_cw_full_warmup_additional_urls`](https://wpcacheautopilot.com/docs/developer-reference/#filter-ekesto_cw_full_warmup_additional_urls) for dynamically adding URLs to full warmups.
+* Enhancement: Fluent Forms — Eligible standalone form pages are now automatically included in full cache warmups, even when absent from your XML sitemaps.
+* Enhancement: Additional URLs and URL Exclusions are now grouped together under Warmup URLs.
+* Enhancement: WordPress.org Plugin Check compatibility, resolving all reported errors and warnings.
+
 ### 1.6.4
 
 *Release Date 18th December 2026*
